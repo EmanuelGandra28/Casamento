@@ -29,7 +29,8 @@ jobs:
       - name: Separar arquivos do site
         run: |
           mkdir _site
-          cp index.html app.js styles.css config.js .nojekyll _site/
+          cp index.html config.js .nojekyll _site/
+          cp -r js css fotos _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

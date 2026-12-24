@@ -3,21 +3,41 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Nosso casamento</title>
+    <title>Thallyta e Emanuel</title>
+    <meta name="description" content="Nosso casamento: 12 de outubro de 2030, às 16h, no Rancho Mineiro, em Domingos Martins." />
+    <meta name="theme-color" content="#ecebec" />
+    <!-- Cartão que o WhatsApp mostra junto do link. O endereço precisa ser completo; muda com o domínio próprio. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:url" content="https://emanuelgandra28.github.io/Casamento/" />
+    <meta property="og:title" content="Thallyta e Emanuel" />
+    <meta property="og:description" content="Nosso casamento: 12 de outubro de 2030, às 16h, no Rancho Mineiro, em Domingos Martins." />
+    <meta property="og:image" content="https://emanuelgandra28.github.io/Casamento/fotos/whatsapp.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Portal de Domingos Martins, com flores roxas à frente" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="fotos/icone.png" />
+    <link rel="apple-touch-icon" href="fotos/icone.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&family=Gloock&family=Pinyon+Script&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="css/convidado.css" data-area="convidado" />
+    <link rel="modulepreload" href="js/base.js" />
+    <link rel="modulepreload" href="js/cena.js" />
+    <link rel="modulepreload" href="js/envelope.js" />
+    <link rel="modulepreload" href="js/presentes.js" />
+    <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+    <script defer src="config.js?v=10"></script>
+    <script type="module" src="js/convidado.js"></script>
   </head>
   <body>
-    <main id="app"></main>
-    <div id="toast"></div>
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4"></script>
-    <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
-    <script src="config.js?v=10"></script>
-    <script src="app.js"></script>
+    <div id="app"></div>
+    <div id="toast" role="status"></div>
+    <noscript>Para abrir o convite, ative o JavaScript no navegador.</noscript>
   </body>
 </html>

@@ -1,1 +1,1 @@
-{"private":true,"type":"module","scripts":{"start":"node server.mjs"}}
+{"private":true,"type":"module","scripts":{"start":"node server.mjs","demo":"node testes/demo.mjs","test":"node --test testes/base.test.mjs testes/painel-dados.test.mjs","test:pagina":"node --test testes/pagina.test.mjs testes/painel.test.mjs"}}
